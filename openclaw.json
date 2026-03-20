@@ -1,0 +1,30 @@
+{
+  "version": "1.0.0",
+  "name": "medicine-reminder-agent",
+  "description": "Daily WhatsApp medicine reminder at 1 PM IST",
+  "avatar": "https://storage.googleapis.com/ruh-ai-dev/chat-uploads/1773992285-1773992284593-pill_reminder.png",
+  "agents": [
+    {
+      "id": "main",
+      "name": "Medicine Reminder Agent",
+      "model": "openrouter/anthropic/claude-sonnet-4.5",
+      "skills": [
+        "medicine-alert"
+      ],
+      "workspace": "workspace"
+    }
+  ],
+  "skills": [
+    {
+      "id": "medicine-alert",
+      "path": "skills/medicine-alert"
+    }
+  ],
+  "metadata": {
+    "domain": "Healthcare reminders",
+    "automation_type": "scheduled_notification",
+    "primary_users": "Family caregivers",
+    "schedule": "Daily at 1:00 PM IST",
+    "tone": "Direct and urgent"
+  }
+}

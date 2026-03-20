@@ -1,0 +1,15 @@
+{
+  "name": "Daily Medicine Reminder",
+  "enabled": true,
+  "schedule": {
+    "kind": "cron",
+    "expr": "30 7 * * *",
+    "tz": "UTC"
+  },
+  "sessionTarget": "isolated",
+  "payload": {
+    "kind": "agentTurn",
+    "message": "Send daily medicine reminder",
+    "timeoutSeconds": 120
+  }
+}

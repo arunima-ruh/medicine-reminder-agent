@@ -1,0 +1,14 @@
+# Lobster Workflow - Medicine Reminder Agent
+# This workflow is included for reference but not used in direct cron mode
+# The agent responds directly to cron messages via SOUL.md orchestration
+
+name: medicine-reminder-workflow
+version: 1.0.0
+description: Daily medicine reminder via WhatsApp
+
+steps:
+  - id: medicine-alert
+    name: Send Medicine Alert
+    skill: medicine-alert
+    depends_on: []
+    description: Sends urgent medicine reminder message via WhatsApp
